@@ -200,12 +200,12 @@
     "@types/mime-types": "3.0.1",
     "@types/node": "26.6.5",
     "@types/semver": "7.8.0",
-    "eslint": "10.13.0",
+    "eslint": "10.17.0",
     "globals": "17.13.0",
     "picomatch": "^4.0.7",
     "semver": "7.8.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.71.2"
+    "typescript-eslint": "8.75.0"
   },
   "peerDependencies": {
     "typescript": ">=6.0.3 <7.0.0"
